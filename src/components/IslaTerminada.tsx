@@ -51,10 +51,9 @@ type GLTFResult = GLTF & {
     ['Material.018']: THREE.MeshStandardMaterial
     ['Material.019']: THREE.MeshStandardMaterial
   }
-  animations: GLTFAction[]
 }
 
-export function Model(props: JSX.IntrinsicElements['group']) {
+export function IslaTerminada(props: JSX.IntrinsicElements['group']) {
   const { nodes, materials } = useGLTF('/IslaTerminada.glb') as unknown as GLTFResult
   return (
     <group {...props} dispose={null}>
